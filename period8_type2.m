@@ -16,9 +16,9 @@ assert TotalDegree(g_II) eq 32 and Degree(g_II,a) eq 32;
 // Construct polynomial F_II
 F_II := R!1;
 for fac in Factorization(g_II) do
-		f := fac[1];
+    f := fac[1];
 		if not IsDivisibleBy(h_II, f) then
-				F_II *:= (Q!LeadingCoefficient(f, 2))^-1 * f;
+		  F_II *:= (Q!LeadingCoefficient(f, 2))^-1 * f;
 		end if;
 end for;
 assert Degree(F_II, a) eq 24;
