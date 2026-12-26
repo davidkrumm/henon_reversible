@@ -14,7 +14,6 @@ J := ideal< R | x1 - x, x2 - y >;
 S := Saturation(I, J);
 Y1_5 := Scheme(AffineSpace(R), S);
 
-
 // Construct curve C
 
 A2<T,U> := AffineSpace(Q, 2);
@@ -25,22 +24,19 @@ F := F / MonomialCoefficient(F, U^6);
 assert F eq U^6 + 11*T*U^4 + 24*U^4 + 19*T^2*U^2 + 96*T*U^2 + 180*U^2 
 + 9*T^3 + 72*T^2 + 180*T + 360;
 
-
 // Construct birational map psi : C -> X
 
 P<z> := PolynomialRing(Q);
 X := HyperellipticCurve(z^5 + 2*z^4 - z^3 + z^2 + 3*z - 6);
 w := U^2 + T;
 psi := map< C -> X | [w/2 + 1, w*(w+6)*U/6, 1] >;
-IsInvertible(psi);
-
+assert IsInvertible(psi);
 
 // Determine rational points on X
 
 Jac := Jacobian(X);
 assert RankBound(Jac) eq 0;
 Xpts := Chabauty0(Jac); Xpts;
-
 
 // Show fibers of psi over (-2,0) and (1,0) are empty
 
