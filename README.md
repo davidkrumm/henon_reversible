@@ -25,7 +25,7 @@ below carries out the computations for one result of the article.
 
 | File | Content |
 |------|---------|
-| `period5.m` | Constructs Y₁(5) by saturation, computes the curve C = C₅ of orbit sums, the birational map to the genus-2 curve X, determines X(Q) by 2-descent and `Chabauty0`, and checks that the fibers over the affine points of X(Q) are empty. |
+| `period5.m` | Constructs Y₁(5) and the curve C = C₅ of orbit sums. |
 
 ### Jacobian +1
 
